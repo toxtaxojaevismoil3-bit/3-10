@@ -1,0 +1,40 @@
+.section_1{
+    padding-top: 117px;
+    padding-bottom: 125px;
+}
+.section_ota{
+    display: flex;
+    margin: 0 auto;
+    gap: 20px;
+}
+.section_bola{
+    width: 325px;
+    padding: 24px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.section_bola_img{
+    position: relative;
+    top: 24px;
+    width: 248px;
+    height: 320px;
+}
+.section_bola__nevara{
+    width: 325px;
+    height: 240px;
+    padding: 59px 16px;
+    text-align: center;
+    background-color: #232028;
+    border-radius: 20px;
+}
+.section_bola_nevara_h2{
+    font-weight: 400;
+    font-size: 32px;
+    color: #FFFFFF;
+}
+.section_boloa_nevara_p{
+    font-weight: 400;
+    font-size: 14px;
+    color: #FFFFFF;
+}
